@@ -36,7 +36,7 @@ Cada parte alterada ganha **Restaurar original**, e **Restaurar tudo** volta ao 
 
 ## Instalar
 
-**Windows 10 e 11 (64 bits).** Abra `Instalar-CoverBatch-Studio.exe` e clique em **Instalar**; não pede senha de administrador. Se o Windows mostrar "O Windows protegeu o computador", clique em **Mais informações** e em **Executar assim mesmo**. Depois, abra pelo atalho no menu Iniciar. Sem instalar: extraia `CoverBatch-Studio-Windows-x64.zip` e abra `CoverBatch Studio.exe`.
+**Windows 10 e 11 (64 bits).** Abra `Instalar-CoverBatch-Studio.exe` e clique em **Instalar**; não pede senha de administrador. Se o Windows mostrar "O Windows protegeu o computador", clique em **Mais informações** e em **Executar assim mesmo**. Depois, abra pelo atalho no menu Iniciar. Para usar a versão portátil, extraia o [ZIP para Windows](https://github.com/ZIRTUNO/coverbatch-studio/releases/latest/download/CoverBatch-Studio-Windows-x64.zip) e abra `CoverBatch Studio.exe`.
 
 **Mac (macOS 11 ou mais novo, chip Apple ou Intel).** Abra `CoverBatch-Studio-macOS.zip` e arraste o app para o atalho **Aplicativos**. Na primeira abertura, o Mac pede uma confirmação: no macOS 15 ou mais novo, em **Ajustes do Sistema > Privacidade e Segurança > Abrir Mesmo Assim**; do 11 ao 14, com **clique direito > Abrir**.
 
@@ -56,7 +56,7 @@ npm test
 npm start
 ```
 
-O [guia de desenvolvimento](docs/DESENVOLVIMENTO.md) mostra onde ficam o compositor de imagens, as regras de identificação da plataforma e os scripts de empacotamento. Para relatar uma falha, informe o sistema operacional, o formato escolhido e um nome de arquivo que reproduza o problema com uma capa de exemplo.
+O [guia de desenvolvimento](docs/DESENVOLVIMENTO.md) mostra onde ficam o compositor de imagens, as regras de identificação da plataforma e os scripts de empacotamento. Ao [relatar uma falha](https://github.com/ZIRTUNO/coverbatch-studio/issues), informe o sistema operacional, o formato escolhido e um nome de arquivo que reproduza o problema com uma capa de exemplo.
 
 ## Créditos
 
