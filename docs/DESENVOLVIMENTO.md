@@ -8,8 +8,8 @@ Requer Node.js 22 ou mais recente (o pacote do Windows leva o 24; o do Mac, o 22
 
 ```powershell
 npm ci
-npm start
 npm test
+npm start
 ```
 
 `npm start` abre em http://127.0.0.1:4317 (ou na próxima porta livre). Opções do lançador: `--data <pasta>`, `--profile <pasta>`, `--port <n>`, `--no-browser`. Sem `--data`, os dados ficam em `.local-data/`.

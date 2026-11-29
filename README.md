@@ -1,18 +1,14 @@
 # CoverBatch Studio
 
-**Carimba capas de jogos em lote, para a loja virtual.** Você solta um ZIP, uma pasta ou as imagens; cada capa sai com o selo da plataforma no canto inferior esquerdo e a logo da loja no direito, sempre na mesma posição e proporção. Tudo roda no próprio computador, sem internet e sem conta.
+Prepare capas de jogos para a loja em um único lote. O CoverBatch Studio identifica PS4 ou PS5 pelo nome do arquivo ou da pasta, aplica o selo da plataforma e a marca da loja e exporta as capas em um ZIP. O processamento é local, em Windows ou macOS.
 
-<p>
-  <a href="https://github.com/ZIRTUNO/coverbatch-studio/releases/latest/download/Instalar-CoverBatch-Studio.exe"><img src="docs/baixar-windows.svg" alt="Baixar para Windows" height="56"></a>
-  &nbsp;
-  <a href="https://github.com/ZIRTUNO/coverbatch-studio/releases/latest/download/CoverBatch-Studio-macOS.zip"><img src="docs/baixar-mac.svg" alt="Baixar para Mac" height="56"></a>
-</p>
+[Baixar para Windows](https://github.com/ZIRTUNO/coverbatch-studio/releases/latest/download/Instalar-CoverBatch-Studio.exe) · [Baixar para macOS](https://github.com/ZIRTUNO/coverbatch-studio/releases/latest/download/CoverBatch-Studio-macOS.zip) · [Todas as versões](https://github.com/ZIRTUNO/coverbatch-studio/releases)
 
 ![Um lote carimbado: cada capa com o selo PS4 ou PS5 e a logo da loja](docs/tela-lote.png)
 
 ## O que ele faz
 
-- **Selo oficial**: os logotipos PS4 e PS5 com a frase escolhida, **Envio imediato**, **Acesso imediato** ou **Pré-venda**. PS4 com o bloco azul; PS5 no preto e branco oficial. Desenhado em vetor, nítido em qualquer tamanho de capa.
+- **Selo da plataforma.** Os selos vetoriais de PS4 e PS5 aceitam três frases de venda: **Envio imediato**, **Acesso imediato** e **Pré-venda**.
 - **Logo da loja** no canto oposto, alinhada pelo centro do selo. Logos largas ou quadradas ganham o mesmo peso visual, e uma sombra suave aparece onde a capa é clara.
 - **PS4 ou PS5 pelo nome**: `fc-27-ps4.jpg`, a pasta `PS5/`, `jogo-ps4-ps5.jpg` (sai nas duas) ou o nome do ZIP. Sem indicação, vale o padrão do kit, com aviso e troca em um clique.
 - **Formato da imagem**: **Original** (a capa inteira, no formato em que veio; as da PlayStation Store são quadradas) ou um formato fixo: **Retrato 4:5** (1200 × 1500), **Quadrada 1:1**, **Retrato 3:4**, **Retrato 2:3**, **Paisagem 16:9** ou **Story 9:16**. Vale para o lote inteiro ou só para uma capa, e o selo mantém o mesmo peso em qualquer formato.
@@ -52,16 +48,16 @@ As capas são processadas no próprio computador e nunca saem dele. O programa n
 
 ## Para desenvolvedores
 
-Node.js 22 ou mais recente:
+Na raiz do repositório, use Node.js 22 ou mais recente. Instale as dependências, rode os testes e abra a interface local.
 
 ```powershell
 npm ci
-npm start
 npm test
+npm start
 ```
 
-Testes, pacotes de Windows e Mac, edição privada e estrutura do código: [docs/DESENVOLVIMENTO.md](docs/DESENVOLVIMENTO.md).
+O [guia de desenvolvimento](docs/DESENVOLVIMENTO.md) mostra onde ficam o compositor de imagens, as regras de identificação da plataforma e os scripts de empacotamento. Para relatar uma falha, informe o sistema operacional, o formato escolhido e um nome de arquivo que reproduza o problema com uma capa de exemplo.
 
----
+## Créditos
 
-Desenvolvido por ZIRTUNO. Os logotipos PS4 e PS5 são marcas da Sony Interactive Entertainment, usados só para identificar a plataforma de cada jogo.
+Desenvolvido pela [Zirtuno](https://github.com/ZIRTUNO). Os logotipos PS4 e PS5 são marcas da Sony Interactive Entertainment, usados só para identificar a plataforma de cada jogo.
